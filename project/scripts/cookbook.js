@@ -117,7 +117,6 @@ if (gallery) {
   render();
 }
 
-// ---------- Share-a-recipe form ----------
 const form = $("#recipe-form");
 if (form) {
   form.addEventListener("submit", e => {

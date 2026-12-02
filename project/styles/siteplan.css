@@ -56,3 +56,9 @@ footer p{margin:0}
   header{flex-direction:column;text-align:center}
   .wf-mobile{width:100%;max-width:280px}
 }
+.swatch.ink{background:var(--ink)}
+.swatch.sage{background:var(--bg)}
+.swatch.magenta{background:var(--magenta)}
+.swatch.aji{background:var(--aji)}
+.swatch.green{background:var(--green)}
+.swatch.blue{background:var(--sea)}
