@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Submit your own family recipe to Sabores del Perú.">
+<title>Share a Recipe | Sabores del Perú</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="flavors.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <a class="logo" href="index.html">Sabores del Perú</a>
+  <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="recipes.html">Recipes</a>
+    <a href="ingredients.html">Ingredients &amp; Traditions</a>
+    <a href="contact.html" aria-current="page">Share a Recipe</a>
+  </nav>
+</header>
+<div class="stripe" aria-hidden="true"></div>
+<main id="main" class="wrap narrow">
+  <h1>Share a Recipe from Your Family</h1>
+  <p class="lead">Tell me how it is made in your home. You can write it the way it was taught to you.</p>
+  <form id="recipe-form" novalidate>
+    <label>Your name
+      <input type="text" name="fullname" required autocomplete="name">
+    </label>
+    <label>Email address
+      <input type="email" name="email" required autocomplete="email">
+    </label>
+    <label>Recipe name
+      <input type="text" name="recipe" required>
+    </label>
+    <label>Region
+      <select name="region" required>
+        <option value="">Choose one</option><option>Coast</option><option>Andes</option><option>Amazon</option>
+      </select>
+    </label>
+    <label>Ingredients
+      <textarea name="ingredients" rows="5" required placeholder="One per line"></textarea>
+    </label>
+    <label>Preparation
+      <textarea name="steps" rows="6" required></textarea>
+    </label>
+    <label>The story behind the recipe (optional)
+      <textarea name="story" rows="3"></textarea>
+    </label>
+    <p id="form-msg" role="status" aria-live="polite"></p>
+    <button class="btn" type="submit">Send recipe</button>
+  </form>
+</main>
+<footer class="site-footer"><p>Made with love to keep our family recipes alive. <span id="fav-count"></span> <a href="references.html">References</a></p></footer>
+<script src="cookbook.js"></script>
+</body>
+</html>

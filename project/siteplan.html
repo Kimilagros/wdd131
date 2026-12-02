@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Site plan for Sabores del Perú, a website of traditional Peruvian family recipes.">
+  <title>Site Plan | Sabores del Perú</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="siteplan.css">
+</head>
+<body>
+  <header>
+    <svg class="logo" viewBox="0 0 64 64" role="img" aria-label="Sabores del Perú logo: a sun over Andean mountains">
+      <circle cx="32" cy="32" r="30" fill="#9b1c55"/>
+      <circle cx="32" cy="24" r="8" fill="#f2a900"/>
+      <path d="M6 50 24 30l10 12 8-8 16 16z" fill="#1f6b52"/>
+    </svg>
+    <div>
+      <h1>Site Plan: Sabores del Perú</h1>
+      <p>A website of traditional Peruvian family recipes</p>
+    </div>
+  </header>
+  <div class="stripe" aria-hidden="true"></div>
+
+  <nav aria-label="Plan sections">
+    <a href="#name">Site name</a>
+    <a href="#purpose">Purpose</a>
+    <a href="#scenarios">Scenarios</a>
+    <a href="#colors">Colors</a>
+    <a href="#typography">Typography</a>
+    <a href="#wireframes">Wireframes</a>
+  </nav>
+
+  <main>
+    <section id="name">
+      <h2>Site Name</h2>
+      <p><strong>Sabores del Perú</strong> (Flavors of Peru)</p>
+      <ul>
+        <li>The name tells visitors right away that the site is about Peruvian food, and "sabores" (flavors) reflects the variety across the coast, the Andes, and the Amazon.</li>
+        <li>The logo shows a sun over Andean mountains, using the same colors as the site.</li>
+        <li>Optional domain idea: <code>saboresdelperu.com</code> (availability not checked).</li>
+      </ul>
+    </section>
+
+    <section id="purpose">
+      <h2>Site Purpose</h2>
+      <p>The site preserves and shares my family's traditional Peruvian recipes in a simple, organized way. It provides:</p>
+      <ul>
+        <li>An introduction to Peruvian cuisine and its three regions: coast, Andes, and Amazon.</li>
+        <li>A recipe gallery that can be filtered by region and category. Each recipe lists ingredients, preparation steps, and cooking time, and the ingredient amounts adjust to the number of servings.</li>
+        <li>A page about key ingredients and cultural traditions, such as ají amarillo, quinoa, potatoes, and pisco.</li>
+        <li>A form where visitors can submit a family recipe of their own.</li>
+      </ul>
+    </section>
+
+    <section id="scenarios">
+      <h2>Scenarios</h2>
+      <p>Questions a visitor from the target audience might ask: home cooks, people with Peruvian roots, and anyone curious about the cuisine.</p>
+      <ul>
+        <li>What are some easy Peruvian dishes I can cook for my family tonight?</li>
+        <li>How do I adjust the ingredients of a recipe for six people instead of four?</li>
+        <li>What is ají amarillo and where can I use it?</li>
+        <li>Which dishes come from the Andes or the Amazon?</li>
+        <li>How can I save my favorite recipes and share my own family recipe?</li>
+      </ul>
+    </section>
+
+    <section id="colors">
+      <h2>Color Schema</h2>
+      <p>The colors come from Andean textiles and Peruvian ingredients. This document uses the same colors.</p>
+      <table>
+        <caption>Colors and where they are used</caption>
+        <thead>
+          <tr><th scope="col">Swatch</th><th scope="col">Name</th><th scope="col">Hex</th><th scope="col">Used for</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><span class="swatch" style="background:#1c2036"></span></td><th scope="row">Night ink</th><td>#1c2036</td><td>Body text, header, and footer backgrounds</td></tr>
+          <tr><td><span class="swatch" style="background:#f6f7f2"></span></td><th scope="row">Soft sage</th><td>#f6f7f2</td><td>Page background</td></tr>
+          <tr><td><span class="swatch" style="background:#9b1c55"></span></td><th scope="row">Textile magenta</th><td>#9b1c55</td><td>Headings, links, Andes accents</td></tr>
+          <tr><td><span class="swatch" style="background:#f2a900"></span></td><th scope="row">Ají yellow</th><td>#f2a900</td><td>Buttons, focus outlines, active navigation</td></tr>
+          <tr><td><span class="swatch" style="background:#1f6b52"></span></td><th scope="row">Amazon green</th><td>#1f6b52</td><td>Amazon accents and success messages</td></tr>
+          <tr><td><span class="swatch" style="background:#1d6f8f"></span></td><th scope="row">Pacific blue</th><td>#1d6f8f</td><td>Coast accents</td></tr>
+        </tbody>
+      </table>
+      <p>Text and background pairs will be checked with a color contrast tool before the project is final.</p>
+    </section>
+
+    <section id="typography">
+      <h2>Typography</h2>
+      <p>Two fonts from Google Fonts, each with a generic fallback.</p>
+      <div class="font-sample heading-font">
+        <h3>Fraunces (serif, with Georgia as fallback)</h3>
+        <p>Used for the site name, page headings, and recipe titles. Example: Lomo saltado</p>
+      </div>
+      <div class="font-sample body-font">
+        <h3>Nunito Sans (sans-serif, with system-ui as fallback)</h3>
+        <p>Used for paragraphs, ingredient lists, preparation steps, navigation, buttons, and form labels. Example: Cook for 35 minutes over high heat.</p>
+      </div>
+    </section>
+
+    <section id="wireframes">
+      <h2>Wireframes</h2>
+      <p>Home page layout. The mobile view is a single column, and the desktop view places the region cards in a row.</p>
+
+      <div class="wireframes">
+        <figure>
+          <div class="wf wf-mobile" aria-hidden="true">
+            <div class="box dark">Logo + menu button</div>
+            <div class="box tall">Hero: title, intro, "View recipes" button</div>
+            <div class="box">Coast card</div>
+            <div class="box">Andes card</div>
+            <div class="box">Amazon card</div>
+            <div class="box dark">Footer + references link</div>
+          </div>
+          <figcaption>Mobile: one column. The menu opens from a button.</figcaption>
+        </figure>
+
+        <figure>
+          <div class="wf wf-desktop" aria-hidden="true">
+            <div class="box dark row">
+              <span>Logo</span><span>Home | Recipes | Ingredients | Share a recipe</span>
+            </div>
+            <div class="box tall">Hero: title, intro, "View recipes" button</div>
+            <div class="cards">
+              <div class="box">Coast card</div>
+              <div class="box">Andes card</div>
+              <div class="box">Amazon card</div>
+            </div>
+            <div class="box dark">Footer + references link</div>
+          </div>
+          <figcaption>Desktop: full navigation bar and three region cards side by side.</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Sabores del Perú site plan. Created for WDD 131.</p>
+  </footer>
+</body>
+</html>
