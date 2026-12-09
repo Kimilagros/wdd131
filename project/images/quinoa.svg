@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Kimberly Milagros Alejos Gutierrez">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<meta name="description" content="Traditional Peruvian family recipes from the coast, the Andes, and the Amazon.">
+<title>Home | Sabores del Perú</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles/flavors.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <a class="logo" href="index.html">Sabores del Perú</a>
+  <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="recipes.html">Recipes</a>
+    <a href="ingredients.html">Ingredients &amp; Traditions</a>
+    <a href="contact.html">Share a Recipe</a>
+  </nav>
+</header>
+<div class="stripe" aria-hidden="true"></div>
+<main id="main">
+  <section class="hero">
+    <h1>From the sea, the Andes, and the jungle to your table</h1>
+    <p>Peruvian cuisine blends native ingredients with the traditions of every community that settled in the country. Here I keep my family's recipes, organized so you can find them and cook them.</p>
+    <a class="btn" href="recipes.html">View recipes</a>
+  </section>
+
+  <section class="wrap">
+    <h2>Three regions, three ways of cooking</h2>
+    <div class="regions">
+      <article class="region coast">
+        <h3>Coast</h3>
+        <p>Fresh fish, lime, and chili peppers. This is where ceviche, causa, and lomo saltado were born.</p>
+        <a href="recipes.html?region=Coast">Coast recipes</a>
+      </article>
+      <article class="region andes">
+        <h3>Andes</h3>
+        <p>Potatoes, quinoa, and corn in more than a thousand varieties, cooked slowly and often underground.</p>
+        <a href="recipes.html?region=Andes">Andes recipes</a>
+      </article>
+      <article class="region amazon">
+        <h3>Amazon</h3>
+        <p>River fish, yuca, plantains, and bijao leaves used to wrap and steam food.</p>
+        <a href="recipes.html?region=Amazon">Amazon recipes</a>
+      </article>
+    </div>
+  </section>
+</main>
+<footer class="site-footer"><p>Made with love to keep our family recipes alive. <span id="fav-count"></span> <a href="references.html">References</a></p></footer>
+<script src="scripts/cookbook.js"></script>
+</body>
+</html>

@@ -1,50 +1,70 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="author" content="Kimberly Milagros Alejos Gutierrez">
-<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
-<meta name="description" content="Browse Peruvian recipes by region and category, adjust servings, and save your favorites.">
-<title>Recipes | Sabores del Perú</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles/flavors.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Kimberly Milagros Alejos Gutierrez">
+  <meta name="description" content="Browse Peruvian recipes by region and category, adjust servings, and save your favorites.">
+  <title>Recipes | Sabores del Perú</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/flavors.css">
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
-  <a class="logo" href="index.html">Sabores del Perú</a>
-  <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
-  <nav id="nav" aria-label="Main">
-    <a href="index.html">Home</a>
-    <a href="recipes.html" aria-current="page">Recipes</a>
-    <a href="ingredients.html">Ingredients &amp; Traditions</a>
-    <a href="contact.html">Share a Recipe</a>
-  </nav>
-</header>
-<div class="stripe" aria-hidden="true"></div>
-<main id="main" class="wrap">
-  <h1>Recipes</h1>
-  <form class="filters" aria-label="Recipe filters" onsubmit="return false">
-    <label>Region
-      <select id="f-region">
-        <option value="">All</option><option>Coast</option><option>Andes</option><option>Amazon</option>
-      </select>
-    </label>
-    <label>Category
-      <select id="f-cat">
-        <option value="">All</option><option>Starter</option><option>Main dish</option><option>Soup</option>
-      </select>
-    </label>
-    <label class="check"><input type="checkbox" id="f-fav"> My favorites only</label>
-  </form>
-  <p id="count" aria-live="polite"></p>
-  <div id="gallery" class="gallery"></div>
-  <p id="empty" class="empty" hidden>No recipes match those filters. Try a different region or category.</p>
-</main>
-<footer class="site-footer"><p>Made with love to keep our family recipes alive. <span id="fav-count"></span> <a href="references.html">References</a></p></footer>
-<script src="scripts/cookbook.js"></script>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">Sabores del Perú</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="recipes.html" aria-current="page">Recipes</a>
+      <a href="ingredients.html">Ingredients &amp; Traditions</a>
+      <a href="contact.html">Share a Recipe</a>
+    </nav>
+  </header>
+  <div class="stripe" aria-hidden="true"></div>
+
+  <main id="main" class="wrap">
+    <h1>Recipes</h1>
+
+    <form class="filters" aria-label="Recipe filters">
+      <label>Region
+        <select id="f-region">
+          <option value="">All</option>
+          <option>Coast</option>
+          <option>Andes</option>
+          <option>Amazon</option>
+        </select>
+      </label>
+      <label>Category
+        <select id="f-cat">
+          <option value="">All</option>
+          <option>Starter</option>
+          <option>Main dish</option>
+          <option>Soup</option>
+        </select>
+      </label>
+      <label class="check">
+        <input type="checkbox" id="f-fav"> My favorites only
+      </label>
+    </form>
+
+    <p id="count" aria-live="polite"></p>
+    <div id="gallery" class="gallery"></div>
+    <p id="empty" class="empty" hidden>No recipes match those filters. Try a different region or category.</p>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      Made with love to keep our family recipes alive.
+      <span id="fav-count"></span>
+      <a href="references.html">References</a>
+    </p>
+  </footer>
+
+  <script src="scripts/cookbook.js"></script>
 </body>
 </html>
